@@ -10,7 +10,7 @@ polkadot-node-network-protocol = { path = "../protocol" }
 polkadot-node-subsystem = { path = "../../subsystem" }
 polkadot-node-subsystem-util = { path = "../../subsystem-util" }
 polkadot-primitives = { path = "../../../primitives" }
-rand = "0.8"
+rand = "0.9"
 
 futures = "0.3.21"
 gum = { package = "tracing-gum", path = "../../gum" }
